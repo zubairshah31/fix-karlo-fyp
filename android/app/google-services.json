@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60218358949",
+    "project_id": "fix-karlo",
+    "storage_bucket": "fix-karlo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60218358949:android:6776021db0d85d766e614c",
+        "android_client_info": {
+          "package_name": "com.example.fix_karlo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB3911YthhVTkv7uTCruX5NPNl075Nw2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
